@@ -22,7 +22,7 @@ Repository for reproducing all experiments, statistical analyses, main figures, 
 
 ## 1. Setting Up the `uv` Environments
 
-Install [`uv`](https://docs.astral.sh/uv/getting-started/installation/) (Python 3.12 is managed automatically).
+Install [`uv`](https://docs.astral.sh/uv/getting-started/installation/).
 
 ### 1.1 Main Environment (`.venv`) — Analysis, Figures, and 20 of 24 VLMs
 
