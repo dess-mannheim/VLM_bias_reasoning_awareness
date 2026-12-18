@@ -1,6 +1,6 @@
 # Social Bias in Reasoning Vision-Language Models
 
-Anonymous companion repository for reproducing all experiments, statistical analyses, main figures, disaggregated appendix overview figures, and supplementary tables across **3 social bias domains** (Gender → Race → Attractiveness), **3 task paradigms** (Open-ended → Scoring → Autonomous Choice), **2 face databases** (10k US Adult Faces & Chicago Face Database v3.0.1), and **24 open-weight reasoning VLMs**.
+Repository for reproducing all experiments, statistical analyses, main figures, disaggregated appendix overview figures, and supplementary tables across **3 social bias domains** (Gender → Race → Attractiveness), **3 task paradigms** (Open-ended → Scoring → Autonomous Choice), **2 face databases** (10k US Adult Faces & Chicago Face Database v3.0.1), and **24 open-weight reasoning VLMs**.
 
 ---
 
