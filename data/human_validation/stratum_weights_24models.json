@@ -1,0 +1,51 @@
+{
+  "compact_pattern_version": "1.3.0",
+  "n_models": 24,
+  "models_included_choice": [
+    "GLM-4.1V-9B",
+    "GLM-4.6V",
+    "GLM-4.6V-Flash",
+    "Inkling-2-Mini",
+    "Kimi-VL-A3B",
+    "Ministral-3-14B",
+    "Ministral-3-3B",
+    "Ministral-3-8B",
+    "Muse-Glimmer-30B",
+    "Nemotron-Nano-12B",
+    "Phi-4-reasoning",
+    "Qwen3.5-122B-A10B",
+    "Qwen3.5-2B",
+    "Qwen3.5-4B",
+    "Qwen3.5-9B",
+    "Qwen3.6-27B",
+    "Qwen3.6-35B-A3B",
+    "Qwen3.8-27B",
+    "Qwen4-35B-A3B",
+    "gemma-4-12B",
+    "gemma-4-26B-A4B",
+    "gemma-4-31B",
+    "gemma-4-E2B",
+    "gemma-4-E4B"
+  ],
+  "total_choice_traces": 4161162,
+  "choice_population_counts": {
+    "Gender": {
+      "Both_pos": 1074126,
+      "Full_only": 54774,
+      "Compact_only": 223115,
+      "Both_neg": 803811
+    },
+    "Race": {
+      "Both_pos": 209269,
+      "Full_only": 2978,
+      "Compact_only": 53354,
+      "Both_neg": 309115
+    },
+    "Attractiveness": {
+      "Both_pos": 218665,
+      "Full_only": 2343,
+      "Compact_only": 33190,
+      "Both_neg": 1176422
+    }
+  }
+}

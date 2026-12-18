@@ -1,0 +1,31 @@
+# Python bytecode and packaging
+__pycache__/
+*.py[codz]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+.venv_*/
+venv/
+
+# Restricted face databases & downloaded external assets
+dataset/
+
+# Raw VLM inference outputs (keep full_results/README.md)
+full_results/*
+!full_results/README.md
+
+# Generated caches, figures, tables, lexicons, matched pairs, and fine-tuned models
+outputs/
+models/
+
+# OS / editor artifacts
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.tmp

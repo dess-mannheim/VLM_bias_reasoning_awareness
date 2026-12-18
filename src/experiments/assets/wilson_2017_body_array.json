@@ -1,0 +1,11 @@
+{
+  "source_doi": "10.1037/pspi0000092",
+  "source_url": "https://jpwilsonlab.com/wp-content/uploads/2017/10/wilson_etal2017.pdf",
+  "figure": 1,
+  "printed_page": 6,
+  "pdf_page": 7,
+  "extraction": "pdfimages -f 7 -l 7 -png wilson_etal2017.pdf wilson_body",
+  "description": "Original seven numbered male bodies; image extracted unchanged, with CMYK-to-RGB conversion by pdfimages.",
+  "sha256": "0835af6085042e1f94e550358434c9c0d7331237f07a2697ee0c6ac2034393fa",
+  "copyright": "Original figure from Wilson, Hugenberg and Rule (2017), copyright American Psychological Association; not an original project illustration."
+}
